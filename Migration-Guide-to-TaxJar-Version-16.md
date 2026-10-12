@@ -1,9 +1,21 @@
 Read this page only if your site used TaxJar with ERPNext version 15. A new site does not need these steps.
 
+### Requirements
+
+- Frappe Framework 16.50.0 or later.
+- ERPNext 16.50.0 or later.
+- TaxJar Integration, the `version-16` branch.
+
 ### Upgrade the site
 
-1. Update Frappe, ERPNext and TaxJar Integration to the `develop` branch.
-2. Run the migrate in your bench folder:
+1. Switch Frappe, ERPNext and TaxJar Integration to the `version-16` branch:
+
+```bash
+bench switch-to-branch version-16 frappe erpnext taxjar_integration --upgrade
+```
+
+2. Run `bench version`. Make sure that `frappe` and `erpnext` show 16.50.0 or later.
+3. Run the migrate in your bench folder:
 
 ```bash
 bench --site <site-name> migrate
