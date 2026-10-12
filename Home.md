@@ -9,7 +9,7 @@ Install the app with [Frappe Bench](https://github.com/frappe/bench).
 - [Contribution Guidelines](https://github.com/frappe/taxjar_integration#contributing)
 - [Report an issue](https://github.com/frappe/taxjar_integration/issues/new)
 - [Run the tests](https://github.com/frappe/taxjar_integration#development)
-- [Migration Guide from TaxJar version 15](https://github.com/frappe/taxjar_integration/wiki/Migration-Guide-from-TaxJar-version-15)
+- [Migration Guide to TaxJar Version 16](https://github.com/frappe/taxjar_integration/wiki/Migration-Guide-to-TaxJar-Version-16)
 
 ### Documentation
 
